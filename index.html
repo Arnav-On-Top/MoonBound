@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoonBound</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>MoonBound</h1>
+    <canvas id="moon" width="400" height="400"></canvas>
+    <h2 id="phase">New Moon</h2>
+    <p id="date"></p>
+    <div class="details">
+        <p>Illumination: <span id="illumination"></span></p>
+        <p>Moon age: <span id="moonAge"></span></p>
+        <p>Next full moon: <span id="nextFull"></span></p>
+    </div>
+    <div class="speed-control">
+        <label for="speed">Speed:</label>
+        <select id="speed">
+            <option value="1">Normal</option>
+            <option value="3600">1 hour/sec</option>
+            <option value="86400">1 day/sec</option>
+            <option value="172800">2 days/sec</option>
+            <option value="259200">3 days/sec</option>
+        </select>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
