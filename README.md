@@ -1,0 +1,3 @@
+An HTML CSS and JS website that shows an close estimate on the current phase of moon so the user doesnt have to go outside to check whether its a full/new moon. Time is synced with the device time and the phase keeps getting updated every second. There are different fast-foward mode to see in the future how the moon would look for example like a specific date. The website uses January 6 2000 at 18:14 UTC which is one of the exact know time of a new moon and calculates how many days have passed since that day. This is not a exact sync and minor difference can be there from the actual phase.
+
+Built as a project for Hack Club's Crescent YSWS [You Ship We Ship] Program under the category Growth.
